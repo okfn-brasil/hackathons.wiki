@@ -24,3 +24,12 @@ TE8|... | ... | ... | ...
 * T1 - trabalho coletivo (cooperação)  em 1 etapa
 * T2 - trabalho coletivo (cooperação)  em 2 etapas
 
+## Siglas de classificação da Hackatona
+
+Usar as siglas acima na seguinte sequência e com prefixo de "G", "I" ou "M" para "grupos", "individual" ou "misto",
+
+      Profixo-TipoEvento-TipoPremiacao
+
+Exemplos `G-TE2-C1`, `I-TE4-CT`, etc.
+
+
