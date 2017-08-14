@@ -15,4 +15,12 @@ TE7|1 semana ou mais | Desenv. software | Criar novo produto | ?
 TE8|... | ... | ... | ...
 
 
- 
+## Taxonomia dos tipos de premiação 
+
+* C1 - competição em uma etapa
+* C2 - competição em duas etapas
+* TC - trabalho coletivo (cooperação) numa etapa e competição na segunda
+* CT - competição numa etapa e trabalho coletivo (cooperação)  na segunda
+* T1 - trabalho coletivo (cooperação)  em 1 etapa
+* T2 - trabalho coletivo (cooperação)  em 2 etapas
+
